@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>HIDDEN PASSAGE</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="page-shell">
+        <main class="game-container" aria-label="Hidden Passage Game">
+            <header class="game-header">
+                <div class="title-group">
+                    <h1 class="game-title">HIDDEN PASSAGE</h1>
+                    <p class="game-subtitle">Uncover the ancient doorway within the ruins</p>
+                </div>
+
+                <div class="hud" aria-live="polite">
+                    <div class="hud-item">
+                        <span class="hud-label">Chamber</span>
+                        <span class="hud-value" id="hudLevel">1</span>
+                    </div>
+                    <div class="hud-item">
+                        <span class="hud-label">Relics</span>
+                        <span class="hud-value" id="hudRelics">0 / 3</span>
+                    </div>
+                    <div class="hud-item">
+                        <span class="hud-label">Score</span>
+                        <span class="hud-value" id="hudScore">0</span>
+                    </div>
+                </div>
+            </header>
+
+            <section class="canvas-wrapper">
+                <canvas id="gameCanvas" width="960" height="540">
+                    Your browser does not support the HTML5 canvas element.
+                </canvas>
+
+                <div class="overlay" id="startOverlay">
+                    <div class="overlay-card">
+                        <h2>HIDDEN PASSAGE</h2>
+                        <p>
+                            Collect the glowing relics to awaken the ancient floor seal and
+                            reveal the hidden passage out of the temple chamber.
+                        </p>
+                        <button type="button" class="btn-primary" id="startBtn">
+                            Enter the Ruins
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="game-footer">
+                <p class="controls-hint">
+                    Move: <kbd>WASD</kbd> or <kbd>Arrow Keys</kbd> &middot; Restart: <kbd>R</kbd>
+                </p>
+
+                <div class="touch-controls" aria-label="Touch directional controls">
+                    <button type="button" class="touch-btn" data-dir="up" aria-label="Move up">&#9650;</button>
+                    <div class="touch-row">
+                        <button type="button" class="touch-btn" data-dir="left" aria-label="Move left">&#9664;</button>
+                        <button type="button" class="touch-btn" data-dir="down" aria-label="Move down">&#9660;</button>
+                        <button type="button" class="touch-btn" data-dir="right"
+                            aria-label="Move right">&#9654;</button>
+                    </div>
+                </div>
+
+                <button type="button" class="btn-secondary" id="restartBtn">
+                    Reset Chamber
+                </button>
+            </footer>
+        </main>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
